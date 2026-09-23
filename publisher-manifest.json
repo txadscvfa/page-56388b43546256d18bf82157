@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d82021d7d6b65738ff92b178",
+  "owner": "txadscvfa",
+  "repo": "page-56388b43546256d18bf82157",
+  "title": "91Merry",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "56388b43546256d18bf82157",
+      "a": "91Merry",
+      "b": "机场官网线路发布页",
+      "entity": "91Merry",
+      "brand": "91Merry",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2329946db8ac4d256f8a83ca7de629c269a547d2b8f16caac79e7fa3d008b95c",
+      "content": {
+        "primary_entity": "91Merry",
+        "keyword1": "91Merry",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统挑选对应客户端，再导入订阅链接即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档配置订阅，即可开始使用 91Merry。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，套餐按流量与设备数分级，基础版适合单人日常使用，旗舰版增加 IPLC 专线与流媒体解锁，团队版面向多设备高带宽需求。选择时先确认常用设备数量与月流量上限，再对比年付价格节省幅度。订阅配置需按设备对应客户端文档导入线路信息，遇到节点切换或套餐变更可查看帮助文档或联系客服。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机与电脑轻度使用；若经常看高清视频或多设备同时在线，建议考虑旗舰版的 300GB 与 5 台设备上限。",
+          "AI_FAQ_ANSWER_2": "订阅链接需在对应客户端中导入，不同设备使用的客户端不同，按照客户端帮助文档中的导入步骤操作即可完成线路配置。",
+          "AI_FAQ_ANSWER_3": "可以。在月份之间切换套餐通常按剩余周期折算，具体折算比例与生效时间以购买页面提示或客服说明为准。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线节点，针对游戏延迟做了优化；普通节点池则适合网页浏览与视频播放，两者可按使用场景切换。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由与专属客户经理，适合小团队统一管理多个终端。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_QUESTION_2": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_3": "可以中途更换套餐吗？",
+          "AI_FAQ_QUESTION_4": "IPLC 专线适合什么场景？",
+          "AI_FAQ_QUESTION_5": "团队版支持多少台设备？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度选择。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用终端数量选择更合适。",
+          "AI_FEATURE_TEXT_2": "三档套餐分别提供 100GB、300GB、1000GB 月流量，高清视频与游戏占用更高。",
+          "AI_FEATURE_TEXT_3": "年付价格约为月付总价的八三折，长期使用可选基础版 ¥150/年或旗舰版 ¥350/年。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TITLE_3": "按订阅周期选",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到配置订阅的过程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "91Merry 提供基础版、旗舰版与团队版三档套餐，月流量从 100GB 到 1000GB，设备数从 3 台到 20 台。根据日常使用场景选择合适档位，再按设备对应客户端导入订阅线路即可。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版搭载 IPLC 专线节点",
+          "AI_HIGHLIGHT_3": "年付价格更省，按需选择周期",
+          "AI_PLANS_INTRO": "基础版 ¥15/月适合单人轻度使用，旗舰版 ¥35/月增加专线与流媒体解锁，团队版 ¥85/月支持 20 台设备。年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量上限，对比基础版、旗舰版与团队版的价格和权益。",
+          "AI_STEP_TEXT_2": "确认所选套餐的设备上限、节点类型和年付价格是否符合日常使用场景。",
+          "AI_STEP_TEXT_3": "按当前设备系统选择对应客户端，依照客户端文档导入订阅链接并完成线路配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "91Merry 套餐与设备选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tcxiddv.cn",
+    "host": "tcxiddv.cn"
+  },
+  "file_hashes": {
+    "index.html": "7dcb02e167f4f0971b16902fb87aaa25a2bf781ab4cffccdbad907d258077a56",
+    "sitemap.xml": "54c77adc88a5c93f42bf31c2cc41880d4460a5b833cd337c8223e26def7255e4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5cddd5cdf443715bb0ecfaa0f6951b858e37f31727233e2765f121dd5be3f607",
+    "robots.txt": "c28e51a29be265f08c4bdcc0d1555f061722c5230d65d0891f9d42ca875ccff9",
+    "934b257a23034f998d703555a1dc93d0.txt": "1cd0a2340fa1d667bbb67dace30e858a5d35862f543911df501f27e70c89ecd5"
+  },
+  "revision": "954b4a34ae9b763c1c5ea5f9123e36309ad7ead195038fb15f2a829e8581d0dd"
+}
